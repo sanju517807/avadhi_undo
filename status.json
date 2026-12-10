@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T15:49:56.688496+05:30",
+  "last_updated": "2026-12-10T19:09:17.484935+05:30",
   "generated_by": "avadhi-undo-scraper",
   "default_district": "ernakulam",
   "districts": {
@@ -148,5 +148,5 @@
       }
     }
   },
-  "source_error": "404 Client Error: Not Found for url: https://prd.kerala.gov.in/ml/pressrelease"
+  "source_error": "HTTPSConnectionPool(host='prd.kerala.gov.in', port=443): Max retries exceeded with url: /ml/pressrelease (Caused by ConnectTimeoutError(<HTTPSConnection(host='prd.kerala.gov.in', port=443) at 0x75e4da1d8190>, 'Connection to prd.kerala.gov.in timed out. (connect timeout=20)'))"
 }
